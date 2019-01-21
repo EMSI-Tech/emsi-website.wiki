@@ -17,6 +17,6 @@ See [Project Timeline](https://github.com/EMSI-Tech/emsi-website/wiki/Project-Ti
 
 ## Requirements
 
-See [Requirements](https://github.com/EMSI-Tech/emsi-website/wiki/Business-and-Technical-Requirements) for details
+See [Requirements](https://github.com/EMSI-Tech/emsi-website/wiki/Requirements) for details
 
 
