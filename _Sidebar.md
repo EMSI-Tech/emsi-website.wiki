@@ -1,1 +1,1 @@
-side bar
+https://github.com/EMSI-Tech/emsi-website/wiki 
