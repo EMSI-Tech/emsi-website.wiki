@@ -15,6 +15,19 @@ Release Date: TBD
 
 ### Technical Stories
 
+* Set Up Digital Oceans Droplet
+* Set Up Jenkins Server
+* Set Up NodeJS / Express Server
+* Set Up Create React App
+* Configure NodeJS / Express Server to Serve App
+* Set Up Docker for App
+* Configure Jenkins Pipeline 
+* Configure Jenkins Pipeline Environment Variables, Build Parameters, and Credentials
+* Configure Build Steps for the App and Docker Container
+* Configure Promotion Pipeline for DEV, UAT, and PROD
+* Set Up REST API in NodeJS / Express Server
+  * List of Endpoints
+
 ### Website
 
 * English and Chinese (Traditional) Support
