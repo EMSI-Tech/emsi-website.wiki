@@ -26,7 +26,23 @@ Release Date: TBD
 * Configure Build Steps for the App and Docker Container
 * Configure Promotion Pipeline for DEV, UAT, and PROD
 * Set Up REST API in NodeJS / Express Server
-  * List of Endpoints
+  * Search
+  * Locations
+  * Log In
+  * Log Out
+  * Reset Password
+  * Users
+  * Account Info
+  * Personal Info
+  * . . . (tbd)
+* Set Up Client Side Routing
+* Set Up Authenticated Routes for Admin Pages
+* Set Up Bootstrap and SCSS
+* Configure Meta Info for index.html
+* Integrate Firebase Libraries to App
+* Integrate Firebase Libraries to Server
+* Integrate Google Maps API to Server
+* Copy Assets from old project to this project (images, fonts, ...)
 
 ### Website
 
