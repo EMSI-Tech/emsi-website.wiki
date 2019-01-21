@@ -1,0 +1,1 @@
+Deployment details linked from architecture page
