@@ -1,5 +1,6 @@
 * [Home](https://github.com/EMSI-Tech/emsi-website/wiki)
 * [Project Timeline](https://github.com/EMSI-Tech/emsi-website/wiki/Project-Timeline)
+* [User Manual (admins only)](https://github.com/EMSI-Tech/emsi-website/wiki/User-Manual )
 * [Documentation](https://github.com/EMSI-Tech/emsi-website/wiki/Documentation)
   * [Website](https://github.com/EMSI-Tech/emsi-website/wiki/EMSI-Website)
     * [Header](https://github.com/EMSI-Tech/emsi-website/wiki/Header)
