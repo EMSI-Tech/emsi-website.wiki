@@ -27,14 +27,27 @@ Release Date: TBD
 * Configure Promotion Pipeline for DEV, UAT, and PROD
 * Set Up REST API in NodeJS / Express Server
   * GET /search
-  * GET /locations
   * POST /login
-  * POST /logout
-  * POST /resetPassword
-  * 
-  * 
-  * 
-  * 
+  * GET /isAuth
+  * POST /logout (Auth)
+  * POST /resetPassword (Auth)
+  * GET /account (Auth)
+  * GET PUT POST DELETE /user (Auth)
+  * GET PUT POST DELETE/user/:id (Auth)
+  * GET /isMasterAdmin (Auth)
+  * GET /isAdmin (Auth)
+  * POST /createUser (Auth)
+  * POST /createLocation (Auth)
+  * GET /users (Auth)
+  * GET /locations (Auth)
+  * GET DELETE /location/:id (Auth)
+  * GET PUT /location/:id/info (Auth)
+  * GET PUT POST DELETE /location/:id/service (Auth)
+  * GET PUT POST DELETE /location/:id/news (Auth)
+  * GET PUT POST DELETE /location/:id/events (Auth)
+  * GET PUT POST DELETE /location/:id/staff (Auth)
+  * GET PUT POST DELETE /location/:id/service (Auth)
+  * GET PUT POST DELETE /location/:id/ministries (Auth)
 * Set Up Client Side Routing
 * Set Up Authenticated Routes for Admin Pages
 * Set Up Bootstrap and SCSS
