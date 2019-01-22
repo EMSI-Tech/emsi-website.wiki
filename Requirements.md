@@ -26,15 +26,15 @@ Release Date: TBD
 * Configure Build Steps for the App and Docker Container
 * Configure Promotion Pipeline for DEV, UAT, and PROD
 * Set Up REST API in NodeJS / Express Server
-  * Search
-  * Locations
-  * Log In
-  * Log Out
-  * Reset Password
-  * Users
-  * Account Info
-  * Personal Info
-  * . . . (tbd)
+  * GET /search
+  * GET /locations
+  * POST /login
+  * POST /logout
+  * POST /resetPassword
+  * 
+  * 
+  * 
+  * 
 * Set Up Client Side Routing
 * Set Up Authenticated Routes for Admin Pages
 * Set Up Bootstrap and SCSS
