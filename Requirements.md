@@ -28,16 +28,16 @@ All ~~stories~~ have been moved to the [Backlog](https://github.com/EMSI-Tech/em
 * ~~Configure Build Steps for the App and Docker Container~~
 * ~~Configure Promotion Pipeline for DEV, UAT, and PROD~~
 * Set Up REST API in NodeJS / Express Server
-  * GET /search
-  * POST /login
-  * GET /isAuth
-  * POST /logout (Auth)
-  * POST /resetPassword (Auth)
-  * GET /account (Auth)
-  * GET PUT POST DELETE /user (Auth)
-  * GET PUT POST DELETE/user/:id (Auth)
-  * GET /isMasterAdmin (Auth)
-  * GET /isAdmin (Auth)
+  * ~~GET /search~~
+  * ~~POST /login~~
+  * ~~GET /isAuth~~
+  * ~~POST /logout (Auth)~~
+  * ~~POST /resetPassword (Auth)~~
+  * ~~GET /account (Auth)~~
+  * ~~GET PUT POST DELETE /user (Auth)~~
+  * ~~GET PUT POST DELETE/user/:id (Auth)~~
+  * ~~GET /isMasterAdmin (Auth)~~
+  * ~~GET /isAdmin (Auth)~~
   * POST /createUser (Auth)
   * POST /createLocation (Auth)
   * GET /users (Auth)
