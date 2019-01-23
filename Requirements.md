@@ -4,6 +4,8 @@ Release Date: TBD
 
 ## Requirements
 
+All ~~stories~~ have been moved to the [Backlog](https://github.com/EMSI-Tech/emsi-website/projects/2)
+
 ### Tasks
 
 * Create Admin User Manual (English)
@@ -188,4 +190,3 @@ Release Date: TBD
 * All Churches Delete Church Panel
 * All Churches Delete Church Panel Service Integration
 * All Churches Delete Church Language Support
-
