@@ -23,7 +23,7 @@ All ~~stories~~ have been moved to the [Backlog](https://github.com/EMSI-Tech/em
 * ~~Set Up Create React App~~
 * ~~Configure NodeJS / Express Server to Serve App~~
 * ~~Set Up Docker for App~~
-* ~~Configure Jenkins Pipeline ~~
+* ~~Configure Jenkins Pipeline~~
 * ~~Configure Jenkins Pipeline Environment Variables, Build Parameters, and Credentials~~
 * ~~Configure Build Steps for the App and Docker Container~~
 * ~~Configure Promotion Pipeline for DEV, UAT, and PROD~~
