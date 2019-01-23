@@ -50,14 +50,14 @@ All ~~stories~~ have been moved to the [Backlog](https://github.com/EMSI-Tech/em
   * GET PUT POST DELETE /location/:id/staff (Auth)
   * GET PUT POST DELETE /location/:id/service (Auth)
   * GET PUT POST DELETE /location/:id/ministries (Auth)
-* Set Up Client Side Routing
-* Set Up Authenticated Routes for Admin Pages
-* Set Up Bootstrap and SCSS
-* Configure Meta Info for index.html
-* Integrate Firebase Libraries to App
-* Integrate Firebase Libraries to Server
-* Integrate Google Maps API to Server
-* Copy Assets from old project to this project (images, fonts, ...)
+* ~~Set Up Client Side Routing~~
+* ~~Set Up Authenticated Routes for Admin Pages~~
+* ~~Set Up Bootstrap and SCSS~~
+* ~~Configure Meta Info for index.html~~
+* ~~Integrate Firebase Libraries to App~~
+* ~~Integrate Firebase Libraries to Server~~
+* ~~Integrate Google Maps API to Server~~
+* ~~Copy Assets from old project to this project (images, fonts, ...)~~
 
 ### Website
 
