@@ -34,15 +34,15 @@ All ~~stories~~ have been moved to the [Backlog](https://github.com/EMSI-Tech/em
   * ~~POST /logout (Auth)~~
   * ~~POST /resetPassword (Auth)~~
   * ~~GET /account (Auth)~~
-  * ~~GET PUT POST DELETE /user (Auth)~~
-  * ~~GET PUT POST DELETE/user/:id (Auth)~~
+  * ~~GET PUT DELETE /user (Auth)~~
+  * ~~GET PUT DELETE /user/:id (Auth)~~
   * ~~GET /isMasterAdmin (Auth)~~
   * ~~GET /isAdmin (Auth)~~
   * POST /createUser (Auth)
   * POST /createLocation (Auth)
   * GET /users (Auth)
   * GET /locations (Auth)
-  * GET DELETE /location/:id (Auth)
+  * GET PUT DELETE /location/:id (Auth)
   * GET PUT /location/:id/info (Auth)
   * GET PUT POST DELETE /location/:id/service (Auth)
   * GET PUT POST DELETE /location/:id/news (Auth)
