@@ -38,18 +38,17 @@ All ~~stories~~ have been moved to the [Backlog](https://github.com/EMSI-Tech/em
   * ~~GET PUT DELETE /user/:id (Auth)~~
   * ~~GET /isMasterAdmin (Auth)~~
   * ~~GET /isAdmin (Auth)~~
-  * POST /createUser (Auth)
-  * POST /createLocation (Auth)
-  * GET /users (Auth)
-  * GET /locations (Auth)
-  * GET PUT DELETE /location/:id (Auth)
-  * GET PUT /location/:id/info (Auth)
-  * GET PUT POST DELETE /location/:id/service (Auth)
-  * GET PUT POST DELETE /location/:id/news (Auth)
-  * GET PUT POST DELETE /location/:id/events (Auth)
-  * GET PUT POST DELETE /location/:id/staff (Auth)
-  * GET PUT POST DELETE /location/:id/service (Auth)
-  * GET PUT POST DELETE /location/:id/ministries (Auth)
+  * ~~POST /createUser (Auth)~~
+  * ~~POST /createLocation (Auth)~~
+  * ~~GET /users (Auth)~~
+  * ~~GET /locations (Auth)~~
+  * ~~GET PUT DELETE /location/:id (Auth)~~
+  * ~~GET PUT /location/:id/info (Auth)~~
+  * ~~GET PUT POST DELETE /location/:id/service (Auth)~~
+  * ~~GET PUT POST DELETE /location/:id/news (Auth)~~
+  * ~~GET PUT POST DELETE /location/:id/events (Auth)~~
+  * ~~GET PUT POST DELETE /location/:id/staff (Auth)~~
+  * ~~GET PUT POST DELETE /location/:id/ministries (Auth)~~
 * ~~Set Up Client Side Routing~~
 * ~~Set Up Authenticated Routes for Admin Pages~~
 * ~~Set Up Bootstrap and SCSS~~
@@ -61,49 +60,49 @@ All ~~stories~~ have been moved to the [Backlog](https://github.com/EMSI-Tech/em
 
 ### Website
 
-* English and Chinese (Traditional) Support
-* Home Page
-* Home Page Banner
-* Home Page Banner Language Support
-* Home Page Bible Verse Ribbon
-* Home Page Bible Verse Ribbon Language Support
-* Home Page About Us Section
-* Home Page About Us Language Support
-* Home Page Locations Section
-* Home Page Locations Language Support
-* Home Page Missions Section
-* Home Page Missions Language Support
-* Home Page Seminary Section
-* Home Page Seminary Language Support
-* Website Header Navigation Desktop
-* Website Header Navigation Mobile
-* Website Header Language Support
-* Website Footer
-* Website Footer Language Support
-* Organization Page
-* Organization Page Language Support
-* Beliefs Page
-* Beliefs Page Language Support
-* Missions Page
-* Missions Page Language Support
-* Seminary Page
-* Seminary Page Language Support
+* ~~English and Chinese (Traditional) Support~~
+* ~~Home Page~~
+* ~~Home Page Banner~~
+* ~~Home Page Banner Language Support~~
+* ~~Home Page Bible Verse Ribbon~~
+* ~~Home Page Bible Verse Ribbon Language Support~~
+* ~~Home Page About Us Section~~
+* ~~Home Page About Us Language Support~~
+* ~~Home Page Locations Section~~
+* ~~Home Page Locations Language Support~~
+* ~~Home Page Missions Section~~
+* ~~Home Page Missions Language Support~~
+* ~~Home Page Seminary Section~~
+* ~~Home Page Seminary Language Support~~
+* ~~Website Header Navigation Desktop~~
+* ~~Website Header Navigation Mobile~~
+* ~~Website Header Language Support~~
+* ~~Website Footer~~
+* ~~Website Footer Language Support~~
+* ~~Organization Page~~
+* ~~Organization Page Language Support~~
+* ~~Beliefs Page~~
+* ~~Beliefs Page Language Support~~
+* ~~Missions Page~~
+* ~~Missions Page Language Support~~
+* ~~Seminary Page~~
+* ~~Seminary Page Language Support~~
 * Search Page
 * Search Page Language Support
 * Search Page Form
 * Search Page Results
 * Search Page Results Language Support
 * Search Page Service Integration
-* Ministries Page
-* Ministries Page Language Support
-* Churches Page
-* Churches Page Language Support
-* Activities Page
-* Activities Page Language Support
-* Courses Page
-* Courses Page Language Support
-* Curriculum Page
-* Curriculum Page Language Support
+* ~~Ministries Page~~
+* ~~Ministries Page Language Support~~
+* ~~Churches Page~~
+* ~~Churches Page Language Support~~
+* ~~Activities Page~~
+* ~~Activities Page Language Support~~
+* ~~Courses Page~~
+* ~~Courses Page Language Support~~
+* ~~Curriculum Page~~
+* ~~Curriculum Page Language Suppor~~t
 * Continents Page
 * Continents Page Language Support
 * Continents Page Service Integration
