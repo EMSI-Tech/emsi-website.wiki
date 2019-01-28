@@ -8,6 +8,8 @@ Based off of the [Requirements](https://github.com/EMSI-Tech/emsi-website/wiki/R
 5. UAT Testing (_~0.5 month est._)
 6. Production Release (_~0.5 month est._)
 
+Total: _~8 months est._
+
 After the first release, we will need to plan for the next release and continue the cycle with smaller iterations.
 
 
