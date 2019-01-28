@@ -3,8 +3,7 @@
 Release Date: TBD
 
 ## Requirements
-
-All ~~stories~~ have been moved to the [Backlog](https://github.com/EMSI-Tech/emsi-website/projects/2)
+All - [x] stories have been moved to the [Backlog](https://github.com/EMSI-Tech/emsi-website/projects/2)
 
 ### Tasks
 
