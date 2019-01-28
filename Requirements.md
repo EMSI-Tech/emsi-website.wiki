@@ -3,7 +3,7 @@
 Release Date: TBD
 
 ## Requirements
-All - [x] stories have been moved to the [Backlog](https://github.com/EMSI-Tech/emsi-website/projects/2)
+All ~~stories~~ have been moved to the [Backlog](https://github.com/EMSI-Tech/emsi-website/projects/2)
 
 ### Tasks
 
@@ -26,7 +26,7 @@ All - [x] stories have been moved to the [Backlog](https://github.com/EMSI-Tech/
 * ~~Configure Jenkins Pipeline Environment Variables, Build Parameters, and Credentials~~
 * ~~Configure Build Steps for the App and Docker Container~~
 * ~~Configure Promotion Pipeline for DEV, UAT, and PROD~~
-* Set Up REST API in NodeJS / Express Server
+* ~~Set Up REST API in NodeJS / Express Server~~
   * ~~GET /search~~
   * ~~POST /login~~
   * ~~GET /isAuth~~
@@ -86,12 +86,12 @@ All - [x] stories have been moved to the [Backlog](https://github.com/EMSI-Tech/
 * ~~Missions Page Language Support~~
 * ~~Seminary Page~~
 * ~~Seminary Page Language Support~~
-* Search Page
-* Search Page Language Support
-* Search Page Form
-* Search Page Results
-* Search Page Results Language Support
-* Search Page Service Integration
+* ~~Search Page~~
+* ~~Search Page Language Support~~
+* ~~Search Page Form~~
+* ~~Search Page Results~~
+* ~~Search Page Results Language Support~~
+* ~~Search Page Service Integration~~
 * ~~Ministries Page~~
 * ~~Ministries Page Language Support~~
 * ~~Churches Page~~
@@ -101,32 +101,32 @@ All - [x] stories have been moved to the [Backlog](https://github.com/EMSI-Tech/
 * ~~Courses Page~~
 * ~~Courses Page Language Support~~
 * ~~Curriculum Page~~
-* ~~Curriculum Page Language Suppor~~t
-* Continents Page
-* Continents Page Language Support
-* Continents Page Service Integration
-* Church Card UI Component
-* Church Card UI Component Language Support
-* Church Details Page
-* Church Details Page Banner
-* Church Details Page Banner Language Support
-* Church Details Page Service Integration
-* Church Details Page Church Image Section
-* Church Details Page Ministries and Fellowship Section
-* Church Details Page Ministries and Fellowship Section Show More
-* Church Details Page Ministries and Fellowship Language Support
-* Church Details Page Upcoming Events Section
-* Church Details Page Upcoming Events Section Show More
-* Church Details Page Upcoming Events Language Support
-* Church Details Page Pastoral Staff Section
-* Church Details Page Pastoral Staff Section Show More
-* Church Details Page Pastoral Staff Language Support
-* Church Details Page Brief History Section
-* Church Details Page Brief History Section Show More
-* Church Details Page Brief History Language Support
-* Church Details Page News and Announcements Section
-* Church Details Page News and Announcements Show More
-* Church Details Page News and Announcements Language Support
+* ~~Curriculum Page Language Support~~
+* ~~Continents Page~~
+* ~~Continents Page Language Support~~
+* ~~Continents Page Service Integration~~
+* ~~Church Card UI Component~~
+* ~~Church Card UI Component Language Support~~
+* ~~Church Details Page~~
+* ~~Church Details Page Banner~~
+* ~~Church Details Page Banner Language Support~~
+* ~~Church Details Page Service Integration~~
+* ~~Church Details Page Church Image Section~~
+* ~~Church Details Page Ministries and Fellowship Section~~
+* ~~Church Details Page Ministries and Fellowship Section Show More~~
+* ~~Church Details Page Ministries and Fellowship Language Support~~
+* ~~Church Details Page Upcoming Events Section~~
+* ~~Church Details Page Upcoming Events Section Show More~~
+* ~~Church Details Page Upcoming Events Language Support~~
+* ~~Church Details Page Pastoral Staff Section~~
+* ~~Church Details Page Pastoral Staff Section Show More~~
+* ~~Church Details Page Pastoral Staff Language Support~~
+* ~~Church Details Page Brief History Section~~
+* ~~Church Details Page Brief History Section Show More~~
+* ~~Church Details Page Brief History Language Support~~
+* ~~Church Details Page News and Announcements Section~~
+* ~~Church Details Page News and Announcements Show More~~
+* ~~Church Details Page News and Announcements Language Support~~
 
 ### Admin
 
