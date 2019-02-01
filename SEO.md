@@ -1,6 +1,6 @@
 
 
-**EMSI specific details can be found [here](https://github.com/EMSI-Tech/emsi-website/wiki/SEO/_edit#applying-to-the-emsi-website)**
+**EMSI specific details can be found [here](https://github.com/EMSI-Tech/emsi-website/wiki/SEO#applying-to-the-emsi-website)**
 
 
 ## Problem 
