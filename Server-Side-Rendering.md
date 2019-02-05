@@ -91,3 +91,8 @@ Make sure we use React/Redux to handle the application state for each component.
 For all pages except the search results and continents pages, the state is the language and static html content. 
 
 For the search results and continents pages, some parts are dynamic such as the church cards. These cards are rendered after making a call to the server for the church snippets data. They are not required and can be deferred to the client. 
+
+**Update**
+For day 1, we don't need to implement all of the Server Side Rendering features. The main requirement is that the page is SEO friendly to web crawlers.
+
+There exists an npm library called [express-bot](https://www.npmjs.com/package/express-bot) to help determine if the request is coming from a human or bot. If human, then we serve the SPA. If bot, then we do SSR to generate the meta tags.
