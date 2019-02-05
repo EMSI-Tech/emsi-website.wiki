@@ -66,6 +66,8 @@ For the EMSI website, we need SEO for every page, including each church's detail
 
 For the Admin Portal, we only need SEO for the log in page. Because the SEO requirements is only one page, we don't need SSR and can rely on the React SPA index.html. 
 
+For each page, we will need the chinese version as well, determined by the query parameter. 
+
 It is important to note that the instructions above covers SEO requirements, but not SSR requirements. 
 
 There are additional steps that ensure that the page state is properly loaded and the content that are asynchrous are rendered in the server before serving to the client. 
