@@ -13,6 +13,8 @@ The user endpoints are used to do user specific actions such as logging in and c
 
 The admin endpoints are used in the admin website to make administrative content changes to users and locations. These endpoints provide enable the admins to content author the pages using the search endpoints.
 
+Some of these endpoints interact with the firebase database. The data schema for some database items can be found [here](https://github.com/EMSI-Tech/emsi-website/wiki/Database).
+
 # Search Endpoints
 
 ## /api/search
