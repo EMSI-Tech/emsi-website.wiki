@@ -161,11 +161,11 @@ The user should be authenticated and either a master admin or an admin that is p
 
 ### GET
 
-...
+This service should retrieve the details for the location with the respective id.
 
 ### PUT
 
-...
+This service should take in location's details schema data and update the location's details data with the id.
 
 ## /api/admin/locations/:id/service
 
@@ -173,19 +173,19 @@ The user should be authenticated and either a master admin or an admin that is p
 
 ### GET
 
-...
+This service should retrieve a list of Sunday service times for the location with the given id.
 
 ### PUT
 
-...
+This service should take in an index and location service schema data and update that item with the new data for the location with the given id.
 
 ### POST
 
-...
+This service should take in the location service schema data and create a new item with the new data for the location with the given id.
 
 ### DELETE
 
-...
+This service should take in an index and delete the service data item at that index for the location with the given id.
 
 ## /api/admin/locations/:id/news
 
@@ -193,19 +193,19 @@ The user should be authenticated and either a master admin or an admin that is p
 
 ### GET
 
-...
+This service should retrieve a list of news and announcements for the location with the given id.
 
 ### PUT
 
-...
+This service should take in an index and location news schema data and update that item with the new data for the location with the given id.
 
 ### POST
 
-...
+This service should take in the location news schema data and create a new item with the new data for the location with the given id.
 
 ### DELETE
 
-...
+This service should take in an index and delete the news data item at that index for the location with the given id.
 
 ## /api/admin/locations/:id/events
 
@@ -213,19 +213,19 @@ The user should be authenticated and either a master admin or an admin that is p
 
 ### GET
 
-...
+This service should retrieve a list of events for the location with the given id.
 
 ### PUT
 
-...
+This service should take in an index and location events schema data and update that item with the new data for the location with the given id.
 
 ### POST
 
-...
+This service should take in the location events schema data and create a new item with the new data for the location with the given id.
 
 ### DELETE
 
-...
+This service should take in an index and delete the events data item at that index for the location with the given id.
 
 ## /api/admin/locations/:id/staff
 
@@ -233,19 +233,19 @@ The user should be authenticated and either a master admin or an admin that is p
 
 ### GET
 
-...
+This service should retrieve a list of pastoral staff members for the location with the given id.
 
 ### PUT
 
-...
+This service should take in an index and location events schema data and update that item with the new data for the location with the given id.
 
 ### POST
 
-...
+This service should take in the location events schema data and create a new item with the new data for the location with the given id.
 
 ### DELETE
 
-...
+This service should take in an index and delete the events data item at that index for the location with the given id.
 
 ## /api/admin/locations/:id/ministries
 
@@ -253,17 +253,16 @@ The user should be authenticated and either a master admin or an admin that is p
 
 ### GET
 
-...
+This service should retrieve a list of ministries for the location with the given id.
 
 ### PUT
 
-...
+This service should take in an index and location ministries schema data and update that item with the new data for the location with the given id.
 
 ### POST
 
-...
+This service should take in the location ministries schema data and create a new item with the new data for the location with the given id.
 
 ### DELETE
 
-...
-
+This service should take in an index and delete the ministries data item at that index for the location with the given id.
