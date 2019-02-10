@@ -1,6 +1,8 @@
 # Overview
 
-A database is used to persist data that can then be managed by other systems such as node servers through async api's. For us, we need to store organization, location, and user level data. Currently, we are using Firebase Realtime Database (RDB) because of its ease of use, low costs, and fast response times. There are some plans in the future to migrate to Firestore, which is a more robust version the Firebase RDB and has just been moved into the general availability state. 
+A database is used to persist data that can then be managed by other systems such as node servers through async api's. For us, we need to store organization, location, and user level data. Currently, we are using Firebase Realtime Database (RDB) because of its ease of use, low costs, and fast response times. 
+
+There are plans in the future to migrate to Firestore, which is a more robust version the Firebase RDB and has just been moved into the general availability state. 
 
 As opposed to traditional database management such as MySQL and MongoDB, Firebase databases are completely serverless and offer many ways such as REST APIs to manage the content. There are also additional features to using these kinds if databases on the Firebase platform such as storage management, user authentication and management, database rules (data protection and integrity), firebase cloud functions, and a single dashboard GUI to handle such tasks in one place.
 
@@ -25,21 +27,72 @@ Data schemas describe the kinds of data constructs we will work with. The exact 
 
 ## Profile Data
 
-...
+* Name
+* Email
+* Password (handled by firebase)
+* Role (admin or master admin)
+* Locations (Array containing id's of locations the user can manage)
 
 ## Location Snippet
 
+* Location Details (item with Location Details Schema)
+* Distance to location (if done through search)
+* Sunday Service Times (array of items with Location Services Schema)
+
 ## Location
+
+* Location Details
+* Sunday Service Times (array of items with Location Services Schema)
+* Ministries and Fellowships (array of items with Location Ministries Schema)
+* Upcoming Events (array of items with Location Events schema)
+* Pastoral Staff (array of items with Location Staff schema)
+* News and Announcements (array of items with Location News schema)
 
 ## Location Details
 
+* ID
+* Name
+* URL
+* Address
+* Phone Number
+* Email
+* Image Url
+* Description
+* Description (zh)
+
 ## Location Services
+
+* ID
+* Lang (en or zh)
+* Name of service
+* Time of service
 
 ## Location News
 
+* ID
+* Lang (en or zh)
+* Text
+
 ## Location Events
+
+* ID
+* Lang (en or zh)
+* Date
+* Title
+* Description
 
 ## Location Staff
 
+* ID
+* Lang (en or zh)
+* Name
+* Position
+* Image Url
+
 ## Location Ministries
 
+* ID
+* Lang (en or zh)
+* Ministry Language
+* Ministry Name
+* Ministry Times
