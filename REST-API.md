@@ -121,44 +121,43 @@ Note that us action cannot be undone.
 
 ### POST
 
-...
+The current user must be authenticated and a master admin. This service must take in the new user's profile schema as well as the email and temporary password. After validating the data, the server will connect to the nodejs firebase sdk and creates the user. It will then create a new entry in the users database area with the new user's profile data.
 
 ## /api/admin/createLocation
 
 ### POST
 
-...
+The current user must be authenticated and a master admin. This service must take in the new location's details schema as well as the name of the url to access this church's details page. After validating the data and that the url is not taken, the server will create a new entry in the locations database area with the new location's details data and default news, events, staff, services, and ministries data.
 
 ## /api/admin/user/:id
 
 ### GET
 
-...
+The user must be authenticated and a master admin to get another user's information. Should return the profile for the user with the given id, Should perform the same actions as the GET user endpoint [above](https://github.com/EMSI-Tech/emsi-website/wiki/REST-API#apiuserprofile).
 
 ### PUT
 
-...
+Should perform the same actions as the PUT user endpoint [above](https://github.com/EMSI-Tech/emsi-website/wiki/REST-API#apiuserprofile) except the current user is authenticated and a master admin and the service takes in a user id.
 
 ### DELETE
 
-...
+Should perform the same actions as the DELETE user endpoint [above](https://github.com/EMSI-Tech/emsi-website/wiki/REST-API#apiuserprofile) except the current user is authenticated and a master admin and the service takes in a user id.
 
 ## /api/admin/location/:id
 
 ### GET
 
-...
-
-### PUT
-
-...
+Should retrieve the location details for the location with the id. The user should be authenticated and either a master admin or an admin that is permissioned to manage this location.
 
 ### DELETE
 
-...
+The user should be authenticated and a master admin in order to delete a location. This service must take in the name of the church in order to confirm this action.
 
+Note that this action cannot be undone.
 
 ## /api/admin/locations/:id/details
+
+The user should be authenticated and either a master admin or an admin that is permissioned to manage this location's details.
 
 ### GET
 
@@ -169,6 +168,8 @@ Note that us action cannot be undone.
 ...
 
 ## /api/admin/locations/:id/service
+
+The user should be authenticated and either a master admin or an admin that is permissioned to manage this location's services times.
 
 ### GET
 
@@ -188,6 +189,8 @@ Note that us action cannot be undone.
 
 ## /api/admin/locations/:id/news
 
+The user should be authenticated and either a master admin or an admin that is permissioned to manage this location's news.
+
 ### GET
 
 ...
@@ -205,6 +208,8 @@ Note that us action cannot be undone.
 ...
 
 ## /api/admin/locations/:id/events
+
+The user should be authenticated and either a master admin or an admin that is permissioned to manage this location's events.
 
 ### GET
 
@@ -224,6 +229,8 @@ Note that us action cannot be undone.
 
 ## /api/admin/locations/:id/staff
 
+The user should be authenticated and either a master admin or an admin that is permissioned to manage this location's staff members.
+
 ### GET
 
 ...
@@ -241,6 +248,8 @@ Note that us action cannot be undone.
 ...
 
 ## /api/admin/locations/:id/ministries
+
+The user should be authenticated and either a master admin or an admin that is permissioned to manage this location's ministries.
 
 ### GET
 
