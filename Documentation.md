@@ -32,49 +32,16 @@ Firebase Storage Web API will be used by the admin website to upload files to Fi
 
 ![EMSI Website Entities](http://drive.google.com/uc?export=view&id=1K1be8TXvPGRFtiQBOJUdDfDo-gJVVtSi)
 
-## EMSI Website
+## Important Links
 
-See [EMSI Website](https://github.com/EMSI-Tech/emsi-website/wiki/EMSI-Website) for details...
-
-## EMSI Admin Portal
-
-See [Admin Portal](https://github.com/EMSI-Tech/emsi-website/wiki/EMSI-Admin-Portal) for details...
-
-## EMSI Server
-
-See [Server](https://github.com/EMSI-Tech/emsi-website/wiki/EMSI-Server) for details...
-
-## REST API
-
-The REST API will be integrated into the EMSI Server via Express and provide content for the website entity, content management and account management for the admin entity.
-
-See [REST API](https://github.com/EMSI-Tech/emsi-website/wiki/REST-API) for details...
-
-## Code Organization
-
-aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaa aaaa
-
-See [READ ME](https://github.com/EMSI-Tech/emsi-website) for details...
-
-## Deployment Model
-
-See [Deployment Model](https://github.com/EMSI-Tech/emsi-website/wiki/Deployment-Model) for details...
+* [EMSI Website](https://github.com/EMSI-Tech/emsi-website/wiki/EMSI-Website)
+* [Admin Portal](https://github.com/EMSI-Tech/emsi-website/wiki/EMSI-Admin-Portal)
+* [EMSI Server](https://github.com/EMSI-Tech/emsi-website/wiki/EMSI-Server)
 
 ## Additional Topics
 
-### SSR
-
-See [Server Side Rendering](https://github.com/EMSI-Tech/emsi-website/wiki/Server-Side-Rendering) for details...
-
-### SEO
-
-See [SEO](https://github.com/EMSI-Tech/emsi-website/wiki/SEO) for details...
-
-### Accessibility
-
-See [Accessibility](https://github.com/EMSI-Tech/emsi-website/wiki/Accessibility) for details...
-
-### PWA and Offline Capabilities
-
-See [PWA and Offline Capabilities](https://github.com/EMSI-Tech/emsi-website/wiki/PWA-and-Offline-Capabilities) for details...
-
+* [Deployment Model](https://github.com/EMSI-Tech/emsi-website/wiki/Deployment-Model)
+* [Server Side Rendering](https://github.com/EMSI-Tech/emsi-website/wiki/Server-Side-Rendering)
+* [SEO](https://github.com/EMSI-Tech/emsi-website/wiki/SEO)
+* [Accessibility](https://github.com/EMSI-Tech/emsi-website/wiki/Accessibility)
+* [PWA and Offline Capabilities](https://github.com/EMSI-Tech/emsi-website/wiki/PWA-and-Offline-Capabilities)
