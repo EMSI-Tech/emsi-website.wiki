@@ -17,9 +17,17 @@ The admin endpoints are used in the admin website to make administrative content
 
 ## /api/search
 
-continent pages, region
-search and results pages
-church details pages
+### GET
+
+This endpoint should take in query parameters that filters out the final resulting array of locations.
+
+**Query Params**
+* (optional) type = "snippet" (default) | "detailed"
+* (optional) continent = name of continent
+* (optional) region = name of region
+* (optional) name = name of church as in url
+
+Note that all of these parameters are optional, so none are provided, by default, the service will return all locations as snippets.
 
 # User Endpoints
 
