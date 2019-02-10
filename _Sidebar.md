@@ -8,6 +8,7 @@
   * [Admin Portal](https://github.com/EMSI-Tech/emsi-website/wiki/EMSI-Admin-Portal)
   * [Server](https://github.com/EMSI-Tech/emsi-website/wiki/EMSI-Server)
   * [REST API](https://github.com/EMSI-Tech/emsi-website/wiki/REST-API)
+  * [Database](https://github.com/EMSI-Tech/emsi-website/wiki/Database)
   * [Deployment Model](https://github.com/EMSI-Tech/emsi-website/wiki/Deployment-Model)
   * [Server Side Rendering](https://github.com/EMSI-Tech/emsi-website/wiki/Server-Side-Rendering)
   * [SEO](https://github.com/EMSI-Tech/emsi-website/wiki/SEO)
