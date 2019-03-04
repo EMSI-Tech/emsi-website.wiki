@@ -20,13 +20,19 @@ Both tools serve different purposes. However, combining them together, you can c
 
 [Promoted Builds Plugin](https://wiki.jenkins.io/display/JENKINS/Promoted+Builds+Plugin) helps us create manual steps to promote certain builds up the environment chain and permission which Jenkins users can execute the promotion.
 
+[Version Number Plugin](https://wiki.jenkins.io/display/JENKINS/Version+Number+Plugin) helps us customize the format of the build number rather than displaying a single number. For example, if I wanted to know the year, month, date, and number of builds done that day in a single build number string, I could customize the build number to appear as follows: 19.3.1.5 (yy.mm.dd.b).
+
 # Applying to the EMSI website and Admin Portal
 
-In the EMSI website and Admin Portal, we will be using Jenkins and Docker for our development pipeline. 
+In the EMSI website and Admin Portal, we will be using Jenkins and Docker for our development pipeline. The pipeline will be Continuous Integration and Continuous Delivery. We will have 3 environments (DEV, STAGE, and PROD), each with their own firebase projects, API keys, and deployed URL (port number).
 
-We will primarily be using Docker to create images from a commit, upload images to a private registry, pulling those a specific tagged image from a Jenkins build step, and running those as Docker containers. In production, we would like to leverage Docker orchestration technologies to scale up our servers. 
+We will be primarily using Docker to develop on our local machines and deploy to our Digital Oceans droplets. The Dockerfile will be located in the source code and will generate a NodeJS image for the EMSI project containing the package.json and all dependencies. During development, we will manually
 
-We will be using Jenkins to automate the steps and implement CI/CD development. Details for the pipeline and jobs can be found below.
+We will primarily be using Docker to create images from a commit, upload images to a private registry, pulling those a specific tagged image from a Jenkins build step, and running those as Docker containers.
+
+In production, we would like to leverage Docker orchestration technologies to scale up our servers. 
+
+Details for the pipeline and jobs can be found below.
 
 ## Jenkins Pipeline
 
